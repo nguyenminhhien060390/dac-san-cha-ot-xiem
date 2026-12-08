@@ -1,0 +1,6 @@
+{
+  "name": "Đặc Sản Xanh - Chuẩn Vị Gốc",
+  "description": "Chả Ớt Xiêm Xanh & Bánh Tráng Tây Ninh tuyển chọn tận lò. Hàng mới mỗi sáng, không hàn the, hút chân không, giao hỏa tốc 2H nội thành.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
